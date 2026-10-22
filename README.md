@@ -1,4 +1,4 @@
-# 📚 LLM-Powered-Semantic-Book-Recommendation-Engine
+# 📚 LLM-Powered-Semantic-Movie-Recommendation-Engine
  
 
 ### LLM-Powered Vector Search || Text-Embeddings || Sentimental-Analysis || Real-Time Gradio UI
