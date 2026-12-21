@@ -3,7 +3,7 @@
 
 ### LLM-Powered Vector Search || Text-Embeddings || Sentimental-Analysis || Real-Time Gradio UI
 
-This project implements a **semantic recommendation engine** that suggests books based on meaning, not just keywords.  
+This project implements a **semantic movie recommendation engine** that suggests books based on meaning, not just keywords.  
 Using **Large Language Models (LLMs)**, vector embeddings, similarity search, and an interactive Gradio dashboard, the system provides intelligent, context-aware book recommendations.
 
 ---
