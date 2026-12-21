@@ -104,7 +104,7 @@ http://127.0.0.1:7860
 ```
 
 There you can:
-- Enter book title / topic / description  
+- Enter movie title / topic / description  
 - View top semantic matches  
 - See similarity score and metadata  
 - Explore through a responsive UI  
